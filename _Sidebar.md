@@ -2,7 +2,7 @@
 
 ## 💯 그라운드 룰
 - [Git Convention](git-convention)
-- [Page 2](wiki/Page-2)
+- [규칙](ground-rule)
 
 ## 📋 회의록
 - [Page 3](wiki/Page-3)
