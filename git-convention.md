@@ -22,7 +22,7 @@ main 브랜치를 중심으로 기능 구현시, 필요한 경우에 rebase를 �
 Commit Message 형식
 
 ```
-<commit type>: <description>
+<commit type> : <description>
 ```
 
 <aside>
