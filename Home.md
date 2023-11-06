@@ -1,10 +1,9 @@
-
 ![image](https://github.com/boostcampwm2023/web07-GBS/assets/21211957/cc6c597b-09aa-4312-8ab0-30eec394dcfa)
 
 ## GBS
 
 ```
-금쪽이들 팀의 방송 플랫폼 만들기!
+금쪽이들의 방송 플랫폼 만들기!
 ```
 
 ## 팀 소개
