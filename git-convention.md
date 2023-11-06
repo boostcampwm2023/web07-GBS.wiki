@@ -8,7 +8,6 @@
 
 <aside>
 💡 ex) feat/#12
-
 </aside>
 
 -  **branch type 종류**
@@ -27,11 +26,7 @@ Commit Message 형식
 ```
 
 <aside>
-💡 ex)
-
--  feat: add user model
--  fix: null exception handling
--  chore: build 17
+💡 ex) feat: add user model, fix: null exception handling, chore: build 17 ...
 </aside>
 
 -  **commit type 종류**
