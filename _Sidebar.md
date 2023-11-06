@@ -1,4 +1,4 @@
-# GBS
+# [GBS](https://github.com/boostcampwm2023/web07-GBS/wiki#gbs)
 
 ## 🎯 프로젝트 규칙
 - [Git Convention](git-convention)
