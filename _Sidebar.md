@@ -11,6 +11,10 @@
 - [📝 Backlog](https://docs.google.com/spreadsheets/d/1W500mLy8KgB72Z6Jxu3mU7P4NrGy8EdgYLOWiS0iAfE/edit?usp=sharing)
 - [📋 회의록](meeting-note)
 
+## 👋 데일리 스크럼
+
+- [🙋 1주차](daily-scrum-week1)
+
 ## 📘 개인 회고
 
 - [📖 1주차](personal-review-week1)
