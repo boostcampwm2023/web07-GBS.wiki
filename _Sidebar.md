@@ -3,12 +3,13 @@
 ## 🎯 프로젝트 규칙
 
 - [❤️ 그라운드 룰](그라운드-룰)
-- [❤️ 깃 컨벤션](깃-컨벤션)
+- [📜 깃 컨벤션](깃-컨벤션)
 
 ## 💻 프로젝트
 
-- [🎨 디자인](https://www.figma.com/file/16PQPx7fxsQy1hIq4L7bJd/%EA%B8%88%EC%AA%BD%EC%9D%B4%EB%93%A4?type=design&node-id=0%3A1&mode=dev)
-- [📝 백로그](https://docs.google.com/spreadsheets/d/1W500mLy8KgB72Z6Jxu3mU7P4NrGy8EdgYLOWiS0iAfE/edit?usp=sharing)
+- [🎨 피그마](https://www.figma.com/file/16PQPx7fxsQy1hIq4L7bJd/%EA%B8%88%EC%AA%BD%EC%9D%B4%EB%93%A4?type=design&node-id=0%3A1&mode=dev)
+- [📌 피그잼](https://www.figma.com/file/NarTnhNImVLZ7tNeBIt7uV/%EA%B8%88%EC%AA%BD%EC%9D%B4%EB%93%A4?type=whiteboard&node-id=0-1&t=jp40Lhigs4VzBHS2-0)
+- [💡 백로그](https://docs.google.com/spreadsheets/d/1W500mLy8KgB72Z6Jxu3mU7P4NrGy8EdgYLOWiS0iAfE/edit?usp=sharing)
 - [📋 회의록](회의록)
 
 ## 👋 데일리 스크럼
@@ -22,3 +23,11 @@
 ## 📚 그룹 회고
 
 - [📦 1주차](그룹-회고-1주차)
+
+## 🍀 공유 문서
+
+- [⚒️ NPM vs Yarn](NPM-vs-Yarn)
+- [🔧 CRA vs Vite](CRA-vs-Vite)
+- [⚙️ 깃허브 레포지토리 관리](깃허브-레포지토리-관리)
+- [📑 서버 구조 설계에 대한 고민](서버-구조-설계에-대한-고민)
+- [📊 채팅 구현에 대한 고민](채팅-구조에-대한-고민)
