@@ -7,34 +7,38 @@
 
 ## 💻 프로젝트
 
-- [🎨 Figma](https://www.figma.com/file/16PQPx7fxsQy1hIq4L7bJd/%EA%B8%88%EC%AA%BD%EC%9D%B4%EB%93%A4?type=design&node-id=0%3A1&mode=dev)
-- [📌 FigJam](https://www.figma.com/file/NarTnhNImVLZ7tNeBIt7uV/%EA%B8%88%EC%AA%BD%EC%9D%B4%EB%93%A4?type=whiteboard&node-id=0-1&t=jp40Lhigs4VzBHS2-0)
-- [💡 Backlog](https://docs.google.com/spreadsheets/d/1W500mLy8KgB72Z6Jxu3mU7P4NrGy8EdgYLOWiS0iAfE/edit?usp=sharing)
+- [🎨 피그마](https://www.figma.com/file/16PQPx7fxsQy1hIq4L7bJd/%EA%B8%88%EC%AA%BD%EC%9D%B4%EB%93%A4?type=design&node-id=0%3A1&mode=dev)
+- [📌 피그잼](https://www.figma.com/file/NarTnhNImVLZ7tNeBIt7uV/%EA%B8%88%EC%AA%BD%EC%9D%B4%EB%93%A4?type=whiteboard&node-id=0-1&t=jp40Lhigs4VzBHS2-0)
+- [💡 백로그](https://docs.google.com/spreadsheets/d/1W500mLy8KgB72Z6Jxu3mU7P4NrGy8EdgYLOWiS0iAfE/edit?usp=sharing)
 - [📋 회의록](회의록)
 
 ## 👋 데일리 스크럼
 
 - [🙋 1주차](1주차-데일리-스크럼)
 - [🙍‍♂️ 2주차](2주차-데일리-스크럼)
-- [🤷‍♀️ 3주차](2주차-데일리-스크럼)
+- [🤷‍♀️ 3주차](3주차-데일리-스크럼)
+- [🙇 4주차](4주차-데일리-스크럼)
 
 ## 📘 개인 회고
 
 - [📖 1주차](1주차-개인-회고)
 - [📙 2주차](2주차-개인-회고)
-- [☕ 3주차](2주차-개인-회고)
+- [☕ 3주차](3주차-개인-회고)
+- [🍽️ 4주차](4주차-개인-회고)
 
 ## 📚 그룹 회고
 
 - [📦 1주차](1주차-그룹-회고)
 - [📓 2주차](2주차-그룹-회고)
-- [📂 3주차](2주차-그룹-회고)
+- [📂 3주차](3주차-그룹-회고)
+- [⌨️ 4주차](4주차-그룹-회고)
 
 ## ✒️ 멘토링 일지
 
 - [💾 1주차](1주차-멘토링-일지)
 - [📬 2주차](2주차-멘토링-일지)
-- [📝 3주차](2주차-멘토링-일지)
+- [📝 3주차](3주차-멘토링-일지)
+- [💽 4주차](4주차-멘토링-일지)
 
 ## 🍀 공유 문서
 
@@ -46,8 +50,15 @@
 - [📻 VPC 네트워크](VPC-네트워크)
 - [🗳️ 디스코드와 github 연결하기](디스코드와-github-연결하기)
 - [📐 간단한-ERD와-API](간단한-ERD와-API)
+- [🚀 프론트 CI, CD](프론트-CI,-CD)
+- [💳 Dockerfile 메모](Dockerfile-메모)
+- [📨 네이버 로그인](네이버-로그인)
+- [🔎 Nest 구조](Nest-구조)
+- [📹 Redis](Redis)
 
 ## ⚠️ 트러블 슈팅
 
 - [📗 Storybook 설치 오류](Storybook-설치-오류)
 - [🎬 맥 docker image build 오류](맥-docker-image-build-오류)
+- [🔖 H264 포맷 문제](H264-포맷-문제)
+- [🎞️ sh 파일 실행 오류](sh-파일-실행-오류)
