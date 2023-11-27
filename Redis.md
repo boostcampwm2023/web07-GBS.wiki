@@ -42,6 +42,6 @@ Redis는 싱글 스레드 형식의 Event Loop 방식이며,  I/O Multiplexing�
 
 4. redis 접속
 
-```docker
-/data# redis-cli
-```
+   ```docker
+   /data# redis-cli
+   ```
