@@ -55,6 +55,8 @@
 - [📨 네이버 로그인](네이버-로그인)
 - [🔎 Nest 구조](Nest-구조)
 - [📹 Redis](Redis)
+- [📥 nGrinder 세팅](nGrinder-세팅)
+- [📷 Nest Test Code](Nest-Test-Code)
 
 ## ⚠️ 트러블 슈팅
 
