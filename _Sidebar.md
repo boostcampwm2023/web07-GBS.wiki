@@ -70,7 +70,7 @@
 ## ⚠️ 트러블 슈팅
 
 - [📗 Storybook 설치 오류](Storybook-설치-오류)
-- [🎬 맥 docker image build 오류](맥-docker-image-build-오류)
+- [🎬 맥 Docker image build 오류](맥-Docker-image-build-오류)
 - [🔖 H264 포맷 문제](H264-포맷-문제)
 - [🎞️ sh 파일 실행 오류](sh-파일-실행-오류)
 - [📼 https 전환](https-전환)
