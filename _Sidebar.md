@@ -66,6 +66,7 @@
 - [📥 nGrinder 세팅](nGrinder-세팅)
 - [📷 Nest Test Code](Nest-Test-Code)
 - [📦 GBS 사용 방법](GBS-사용-방법)
+- [💪 아프리카 TV & GBS 동시송출 후기](https://chestnutfarmland.tistory.com/167)
 
 ## ⚠️ 트러블 슈팅
 
